@@ -1,6 +1,6 @@
 # Portfólio de Yure Francisco
 
-Página única, estática e responsiva, com tema escuro e visual de terminal. Feita só com HTML, CSS e JavaScript, sem framework e sem backend, pronta para o GitHub Pages.
+Página única, estática e responsiva, com tema escuro e claro (botão no menu), paleta verde-água e lima, visual de terminal e animações leves. Feita só com HTML, CSS e JavaScript, sem framework e sem backend, pronta para o GitHub Pages.
 
 Estrutura e linguagem visual inspiradas em outro portfólio público (menu fixo, seções numeradas, rótulos `//`, ficha `.json`, tags e selos). Nenhum texto, imagem, nome, link ou dado dele foi copiado.
 
@@ -8,13 +8,13 @@ Estrutura e linguagem visual inspiradas em outro portfólio público (menu fixo,
 
 | Seção | Conteúdo |
 | --- | --- |
-| Hero | Nome, rótulo digitado, frase de valor e dois botões |
-| 01 Sobre | Resumo profissional e `ficha.json` em cartão de terminal |
-| 02 Habilidades | Quatro grupos; tag cheia = uso no dia a dia, tag tracejada = em estudo |
+| Hero | Nome, rótulo digitado, frase de valor, dois botões, redes (GitHub, e-mail, LinkedIn) e indicador de rolagem |
+| 01 Sobre | Resumo profissional, botão Baixar currículo, detalhes (atuação, formação, foco atual) e `ficha.json` em cartão de terminal |
+| 02 Habilidades | "O que sei fazer": quatro grupos com ícone e descrição; tag cheia = uso no dia a dia, tag tracejada = em estudo |
 | 03 Experiência | Linha do tempo com três cargos |
 | 04 Certificações | Selos com link da Credly onde existe credencial |
 | 05 Em estudo | Temas com barra de progresso (autoavaliação) |
-| 06 Contato | E-mail, WhatsApp, LinkedIn e botão Baixar currículo |
+| 06 Contato | E-mail, WhatsApp e LinkedIn; rodapé com redes |
 
 A seção Projetos está oculta até haver repositórios publicados.
 
@@ -44,7 +44,7 @@ Abra o `index.html` no navegador. As fontes vêm do Google Fonts e precisam de i
 | Mudar um percentual de estudo | `index.html`, seção 05: troque o `value` do `<progress>` e o texto com `%` |
 | Colocar a foto | Salve em `assets/`, troque a `<div class="hero__avatar">` por uma `<img>` com `alt` descritivo e ajuste o tamanho no `style.css` |
 | Trocar o currículo | Substitua `assets/Yure_Francisco_curriculo.pdf`, mantendo o nome |
-| Mudar as cores | Bloco `:root` no topo do `style.css` |
+| Mudar as cores | Blocos `:root[data-theme="dark"]` e `:root[data-theme="light"]` no topo do `style.css` |
 
 Regra do conteúdo: o que for estudo ou laboratório fica marcado como "em estudo", separado da experiência de trabalho.
 
@@ -53,8 +53,9 @@ Regra do conteúdo: o que for estudo ou laboratório fica marcado como "em estud
 - Um único `h1` e títulos em ordem.
 - Link "Pular para o conteúdo" e foco visível em todos os controles.
 - Áreas de toque de pelo menos 44 px.
-- Respeita `prefers-reduced-motion`: sem digitação e sem animações de entrada.
-- Contraste mínimo de 5,6 para 1 nos textos.
+- Respeita `prefers-reduced-motion`: sem digitação, sem brilhos flutuantes e sem animações de entrada.
+- Tema claro e escuro: segue o aparelho na primeira visita e guarda a escolha do visitante.
+- Contraste mínimo de 4,7 para 1 nos textos, nos dois temas.
 
 ## Publicar no GitHub Pages
 
