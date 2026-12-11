@@ -10,13 +10,23 @@ Estrutura e linguagem visual inspiradas em outro portfólio público (menu fixo,
 | --- | --- |
 | Hero | Nome, rótulo digitado, frase de valor, dois botões, redes (GitHub, e-mail, LinkedIn) e indicador de rolagem |
 | 01 Sobre | Resumo profissional, botão Baixar currículo, detalhes (atuação, formação, foco atual) e `ficha.json` em cartão de terminal |
-| 02 Habilidades | "O que sei fazer": quatro grupos com ícone e descrição; tag cheia = uso no dia a dia, tag tracejada = em estudo |
-| 03 Experiência | Linha do tempo com três cargos |
-| 04 Certificações | Selos com link da Credly onde existe credencial |
+| 02 Habilidades | "O que sei fazer", em dois grupos que seguem o Sobre do LinkedIn: "O que faço no dia a dia" (5 cartões) e "O que venho construindo (labs e estudos)" (6 cartões); tag cheia = uso no dia a dia, tag tracejada = em estudo |
+| 03 Experiência | Linha do tempo com três cargos, com o texto do LinkedIn |
+| 04 Certificações | 6 certificações principais e 6 selos menores, com link da Credly onde existe credencial |
 | 05 Em estudo | Temas com barra de progresso (autoavaliação) |
 | 06 Contato | E-mail, WhatsApp e LinkedIn; rodapé com redes |
 
 A seção Projetos está oculta até haver repositórios publicados.
+
+## Versão 4: nova estrutura do LinkedIn (dez/2026)
+
+- Certificação nova: AWS Incident Response Demonstrated (nov/2026, válida até nov/2027).
+- Habilidades reorganizadas nos dois grupos do Sobre do LinkedIn; Zabbix e Grafana passaram a "uso no dia a dia".
+- Experiência da Farmácia Indiana com os 8 tópicos como estão no LinkedIn.
+- Rótulo do Hero com "gestão de incidentes" e descrição da página com Linux, Docker e SQL.
+- Formação: Análise e Desenvolvimento de Sistemas (Una), concluído em fev/2026.
+- Correção: o anel do avatar do Hero podia estourar a largura em tablets (até 20 px); `main{overflow-x:clip}` resolve.
+- Fora do site por decisão do dono: IFMG, DevOpsDays BH, "Oportunidades que busco" e a cidade.
 
 ## Arquivos
 
@@ -41,6 +51,7 @@ Abra o `index.html` no navegador. As fontes vêm do Google Fonts e precisam de i
 | --- | --- |
 | Trocar um texto | `index.html`, dentro da seção correspondente |
 | Adicionar um certificado | `index.html`, seção 04: copie um `<li class="badge reveal">` e troque nome, emissor, data e link |
+| Adicionar uma habilidade | `index.html`, seção 02: copie um `<article class="skill reveal">` no grupo certo; use `tag tag--study` para o que ainda é estudo |
 | Mudar um percentual de estudo | `index.html`, seção 05: troque o `value` do `<progress>` e o texto com `%` |
 | Colocar a foto | Salve em `assets/`, troque a `<div class="hero__avatar">` por uma `<img>` com `alt` descritivo e ajuste o tamanho no `style.css` |
 | Trocar o currículo | Substitua `assets/Yure_Francisco_curriculo.pdf`, mantendo o nome |

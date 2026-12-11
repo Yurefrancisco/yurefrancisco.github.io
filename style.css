@@ -127,6 +127,10 @@ main{padding-top:var(--bar)}
 .skills__title{font-family:var(--mono);font-weight:500;font-size:clamp(20px,3vw,26px);letter-spacing:.08em;color:var(--accent);margin:0 0 14px}
 .legend{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 26px}
 .skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.skills__group{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-weight:500;font-size:14px;letter-spacing:.1em;color:var(--accent-2);margin:36px 0 16px}
+.skills__group::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--border),transparent)}
+.skills__group span{color:var(--muted);letter-spacing:.06em}
+.skill--wide{grid-column:1/-1}
 .skill{border-radius:12px;padding:22px}
 .skill__title{font-family:var(--mono);font-weight:500;font-size:16px;margin:0 0 14px}
 .tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
@@ -193,6 +197,7 @@ main{padding-top:var(--bar)}
 .social:hover{color:var(--accent);border-color:var(--accent);transform:translateY(-4px);box-shadow:0 10px 24px -10px var(--accent)}
 .js .hero .socials{animation:rise .9s cubic-bezier(.2,.8,.2,1) .75s both}
 .hero{position:relative}
+main{overflow-x:clip}
 .scroll-hint{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);display:flex;justify-content:center;width:44px;height:56px;text-decoration:none}
 .scroll-hint__line{display:block;width:2px;height:40px;margin-top:8px;border-radius:2px;background:linear-gradient(var(--accent),transparent);transform-origin:top;animation:scrollline 2s ease-in-out infinite}
 @keyframes scrollline{0%{transform:scaleY(0);opacity:1}60%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
